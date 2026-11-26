@@ -1,0 +1,3 @@
+- Español: tinynorte explica, con fecha y enlace oficial, qué cambió en los menús y funciones de Claude. Lee [lo último que cambió](tinynorte/README.md#lo-último-que-cambió) o [su bitácora](tinynorte/skills/tinynorte/references/bitacora.md).
+- English: tinynorte explains, with dates and official links, what changed in Claude's menus and features. Read [what changed lately](tinynorte/README.md#what-changed-lately) or [its change log](tinynorte/skills/tinynorte/references/bitacora.md).
+- 中文：tinynorte 用日期和官方链接说明 Claude 的菜单和功能变了什么。请阅读[最近的变化](tinynorte/README.md#最近的变化)或[它的变更记录](tinynorte/skills/tinynorte/references/bitacora.md)。

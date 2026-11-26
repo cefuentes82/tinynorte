@@ -1,0 +1,14 @@
+{
+  "name": "tinynorte",
+  "displayName": "tinynorte",
+  "version": "0.1.0",
+  "description": "tinynorte te señala el norte: explica, con fecha y enlace oficial, qué cambió en los menús y funciones de Claude y qué significa para ti · tinynorte shows the way: it explains, with dates and official links, what changed in Claude's menus and features and what it means for you · tinynorte：为你指路的小指南，用日期和官方链接说明 Claude 的菜单和功能变了什么，以及对你意味着什么",
+  "author": {
+    "name": "cefuentes82",
+    "url": "https://github.com/cefuentes82"
+  },
+  "homepage": "https://github.com/cefuentes82/tinynorte",
+  "repository": "https://github.com/cefuentes82/tinynorte",
+  "supportUrl": "https://github.com/cefuentes82/tinynorte/issues",
+  "license": "MIT"
+}
